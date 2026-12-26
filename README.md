@@ -32,6 +32,7 @@ JavaScript · TypeScript · Python · Go · React · FastAPI · PostgreSQL · Su
 ### Connect
 
 - [Portfolio](https://matteojose3112-bit.github.io/aster/)
+- [LinkedIn](https://www.linkedin.com/in/matteo-jose-velez-09628641a)
 - [Upwork](https://www.upwork.com/freelancers/~016feff03a0c8dbb71)
 - [Fiverr](https://www.fiverr.com/s/50AzyLb)
 - [GitHub](https://github.com/matteojose3112-bit)
